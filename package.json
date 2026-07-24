@@ -44,6 +44,9 @@
         "*.ts": "eslint",
         "*.mjs": "eslint"
     },
+    "peerDependencies": {
+        "@crawlee/core": "~3"
+    },
     "devDependencies": {
         "@apify/eslint-config": "^1.2.0",
         "@apify/tsconfig": "^0.1.2",
